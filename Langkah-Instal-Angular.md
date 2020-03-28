@@ -3,6 +3,8 @@ MUHAMMAD IMAM AKBAR / KELAS TEORI TEKWEB LANJUT B / KELAS PRAKTIKUM TEKWEB LANJU
 
 **## LANGKAH LANGKAH INSTAL ANGULAR **
 
+
+
 1. Buka cmd pada laptop atau komputer anda
 ![5A](https://user-images.githubusercontent.com/62318068/77815764-fbaaf080-70ef-11ea-8029-7697c618a38f.png)
 2. Ketikkan cd enter kemudia ketikkan lagi npm install -g @angular/cli
